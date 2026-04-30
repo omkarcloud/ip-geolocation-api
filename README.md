@@ -2,14 +2,14 @@
 
 # IP Geolocation API
 
-Get city, region, country, coordinates, timezone, ISP, currency, and continent for any IPv4 or IPv6 address via a simple REST API. 5,000 free requests/month.
+Get city, region, country, coordinates, timezone, ISP, currency, and continent for any IPv4 or IPv6 address via a simple REST API. 100 free requests/month.
 
 ## Key Features
 
 - Look up any IPv4 or IPv6 address
 - Get 14 data points per IP: city, region, country, coordinates, postal code, timezone, ISP, continent, currency, country flag, and EU status
 - Live data from authoritative sources — no stale caches
-- **5,000 requests/month on free tier**
+- **100 requests/month on free tier**
 - Example Response:
 ```json
 {
@@ -44,7 +44,7 @@ Get city, region, country, coordinates, timezone, ISP, currency, and continent f
 
 Create an account at [omkar.cloud](https://www.omkar.cloud/auth/sign-up?redirect=/api-key) to get your API key.
 
-It takes just 2 minutes to sign up. You get 5,000 free requests every month — more than enough for most developers to get their job done without paying a dime.
+It takes just 2 minutes to sign up. You get 100 free requests every month for IP geolocation data.
 
 This is a well built product, and your search for the best IP Geolocation API ends right here.
 
@@ -214,10 +214,10 @@ Very Accurate. Data is pulled from authoritative data sources for every request.
 
 | Plan | Price | Requests/Month |
 |------|-------|----------------|
-| Free | $0 | 5,000 |
-| Starter | $25 | 100,000 |
-| Grow | $75 | 1,000,000 |
-| Scale | $150 | 10,000,000 |
+| Free | $0 | 100 |
+| Starter | $16 | 3,000 |
+| Grow | $48 | 15,000 |
+| Scale | $148 | 75,000 |
 
 ## Questions? We have answers.
 
